@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Routine Check"
+rootProject.name = "Fatec+"
 include(":app")
